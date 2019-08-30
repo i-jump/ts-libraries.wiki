@@ -4,7 +4,7 @@ Welcome to the ts-libraries wiki!
     <img src="/i-jump/ts-libraries/raw/master/img/ts.jpg" width="400">
   </a>
 </p>
-<h4 align="center">ts-libraries <br> <br> <img src="https://github.com/i-jump/ts-libraries/img/npm.png"/></h4>
+<h4 align="center">ts-libraries <br> <br> <img src="/i-jump/ts-libraries/raw/master/img/npm.png"/></h4>
 <p align="center">一个简化ts打包开发的工具库</p>
 
 做这个工具库的目的是为了：
