@@ -1,7 +1,7 @@
 Welcome to the ts-libraries wiki!
 <p align="center">
   <a href="https://github.com/i-jump/ts-librarys.git">
-    <img src="https://github.com/i-jump/ts-libraries/img/ts.jpg" width="400">
+    <img src="/i-jump/ts-libraries/raw/master/img/ts.jpg" width="400">
   </a>
 </p>
 <h4 align="center">ts-libraries <br> <br> <img src="https://github.com/i-jump/ts-libraries/img/npm.png"/></h4>
